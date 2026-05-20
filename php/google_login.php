@@ -40,7 +40,7 @@ if (isset($_GET['code'])) {
         $email = $user['email'];
         $name = $user['name'];
 
-        $conn = new mysqli("localhost", "root", "", "explore_srilanka_db", 3307);
+        $conn = new mysqli("127.0.0.1", "root", "", "explore_srilanka_db", 3307);
 
         if ($conn->connect_error) {
             die("Database connection failed.: " . $conn->connect_error);
